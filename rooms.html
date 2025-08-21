@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rooms and pricing at HOTEL KRISHNA DELUXE - Deluxe Non-AC and Super Deluxe AC rooms in Katra." />
+  <title>Rooms & Pricing | Hotel Krishna Deluxe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <div class="brand-logo">K</div>
+        <div class="brand-title">HOTEL KRISHNA DELUXE</div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms & Pricing</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="policies.html">Policies</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html#booking-form" class="nav-cta">Book Now</a>
+      <button class="menu-toggle" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title mt-0">Rooms & Pricing</h1>
+        <p class="section-sub">Choose from our comfortable, thoughtfully furnished rooms tailored for all travelers.</p>
+
+        <div class="card-grid mt-6">
+          <div class="card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1555992336-03a23c4a31d2?q=80&w=1600&auto=format&fit=crop" alt="Double Bed Deluxe Non-AC" />
+            <div class="card-body">
+              <h3 class="mt-0">Double Bed Deluxe Non-AC</h3>
+              <span class="price">INR 1,269</span>
+              <p class="text-muted">Ideal for budget-friendly stays. Features a comfortable double bed, attached bathroom, television, bottled water, housekeeping, and hot/cold water.</p>
+              <a class="btn btn-primary" href="contact.html#booking-form">Book Now</a>
+            </div>
+          </div>
+          <div class="card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1551776235-dde6d4829808?q=80&w=1600&auto=format&fit=crop" alt="Super Deluxe Double Bed AC" />
+            <div class="card-body">
+              <h3 class="mt-0">Super Deluxe Double Bed AC</h3>
+              <span class="price">INR 1,457</span>
+              <p class="text-muted">Extra comfort with air-conditioning. Includes double bed, attached bathroom, satellite TV, desk, bathrobes, housekeeping, and hot/cold water.</p>
+              <a class="btn btn-primary" href="contact.html#booking-form">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-muted mt-6">Rates may vary by season and availability. For the best rates, please contact us directly.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand" style="margin-bottom: 10px;">
+          <div class="brand-logo">K</div>
+          <div class="brand-title">HOTEL KRISHNA DELUXE</div>
+        </div>
+        <p>Panthal Road, Katra, Jammu & Kashmir 182301</p>
+      </div>
+      <div>
+        <h4 class="mt-0">Quick Links</h4>
+        <p><a href="rooms.html">Rooms & Pricing</a></p>
+        <p><a href="facilities.html">Facilities</a></p>
+        <p><a href="gallery.html">Gallery</a></p>
+        <p><a href="policies.html">Policies</a></p>
+      </div>
+      <div>
+        <h4 class="mt-0">Contact</h4>
+        <p>Phone: <a href="tel:+91XXXXXXXXXX">+91 XXXXX-XXXXX</a></p>
+        <p>Email: <a href="mailto:info@hotelkrishnadeluxe.com">info@hotelkrishnadeluxe.com</a></p>
+      </div>
+      <div>
+        <h4 class="mt-0">Bookings</h4>
+        <p>Plan your stay with us. Secure and hassle-free booking.</p>
+        <p><a class="btn btn-primary" href="contact.html#booking-form">Book Now</a></p>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Hotel Krishna Deluxe. All rights reserved.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+  
+</html>
+
+

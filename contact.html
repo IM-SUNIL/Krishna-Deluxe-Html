@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact HOTEL KRISHNA DELUXE, Katra - Address, phone, email, and booking form with Google Maps." />
+  <title>Contact & Booking | Hotel Krishna Deluxe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <div class="brand-logo">K</div>
+        <div class="brand-title">HOTEL KRISHNA DELUXE</div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms & Pricing</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="policies.html">Policies</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="#booking-form" class="nav-cta">Book Now</a>
+      <button class="menu-toggle" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title mt-0">Contact & Booking</h1>
+        <p class="section-sub">We are here to help. Reach out to us for bookings and inquiries.</p>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3 class="mt-0">Hotel Info</h3>
+            <p><strong>Address:</strong> Panthal Road, Katra, Jammu & Kashmir – 182301</p>
+            <p><strong>Phone:</strong> <a href="tel:+91XXXXXXXXXX">+91 XXXXX-XXXXX</a></p>
+            <p><strong>Email:</strong> <a href="mailto:info@hotelkrishnadeluxe.com">info@hotelkrishnadeluxe.com</a></p>
+
+            <div class="mt-6">
+              <iframe title="Hotel Krishna Deluxe Map" src="https://www.google.com/maps?q=Katra%20Jammu%20and%20Kashmir&output=embed" width="100%" height="280" style="border:0;border-radius:12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <h3 class="mt-0">Booking Form</h3>
+            <form id="booking-form" class="mt-4">
+              <div class="form-grid">
+                <div>
+                  <label for="name">Name</label>
+                  <input id="name" name="name" required placeholder="Your full name" />
+                </div>
+                <div>
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" required placeholder="you@example.com" />
+                </div>
+                <div>
+                  <label for="phone">Phone</label>
+                  <input id="phone" name="phone" type="tel" placeholder="Optional" />
+                </div>
+                <div>
+                  <label for="date">Date of Stay</label>
+                  <input id="date" name="date" type="date" required />
+                </div>
+                <div class="full">
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message" placeholder="Your query or special requests"></textarea>
+                </div>
+                <div class="full">
+                  <button type="submit" class="btn btn-primary">Send Booking Request</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand" style="margin-bottom: 10px;">
+          <div class="brand-logo">K</div>
+          <div class="brand-title">HOTEL KRISHNA DELUXE</div>
+        </div>
+        <p>Panthal Road, Katra, Jammu & Kashmir 182301</p>
+      </div>
+      <div>
+        <h4 class="mt-0">Quick Links</h4>
+        <p><a href="rooms.html">Rooms & Pricing</a></p>
+        <p><a href="facilities.html">Facilities</a></p>
+        <p><a href="gallery.html">Gallery</a></p>
+        <p><a href="policies.html">Policies</a></p>
+      </div>
+      <div>
+        <h4 class="mt-0">Contact</h4>
+        <p>Phone: <a href="tel:+91XXXXXXXXXX">+91 XXXXX-XXXXX</a></p>
+        <p>Email: <a href="mailto:info@hotelkrishnadeluxe.com">info@hotelkrishnadeluxe.com</a></p>
+      </div>
+      <div>
+        <h4 class="mt-0">Bookings</h4>
+        <p>Plan your stay with us. Secure and hassle-free booking.</p>
+        <p><a class="btn btn-primary" href="#booking-form">Book Now</a></p>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Hotel Krishna Deluxe. All rights reserved.</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
+
+
